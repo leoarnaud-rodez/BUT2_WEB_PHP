@@ -50,13 +50,11 @@
 			$criteres = "";
 			
 			if (___) {
-				if (___) {
-					___
-				}
+
 			}
 			/*
 			 * si designation est ""
-			 * si pas de where ajout d'un where
+			 * ajout d'un where
 			 * ajout de désignation Like %designation%
 			 */
 			if (___) {

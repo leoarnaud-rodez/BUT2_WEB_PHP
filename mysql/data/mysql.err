@@ -626,3 +626,13 @@
 2026-11-17T09:49:44.309958Z 0 [System] [MY-015015] [Server] MySQL Server - start.
 2026-11-17T09:49:44.372767Z 0 [System] [MY-010116] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 6668
 2026-11-17T09:49:44.767458Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-17T09:50:02.269235Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-17T09:50:09.023739Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2026-11-17T09:50:09.027272Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2026-11-17T09:50:09.481147Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-11-17T09:50:09.481477Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-11-17T09:50:09.857759Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-11-17T09:50:09.857832Z 0 [System] [MY-010931] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-11-25T08:26:28.083328Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-11-25T08:26:28.152940Z 0 [System] [MY-010116] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 13304
+2026-11-25T08:26:28.973323Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
