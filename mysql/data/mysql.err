@@ -643,3 +643,22 @@
 2026-11-25T08:27:01.671855Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
 2026-11-25T08:27:02.143143Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
 2026-11-25T08:27:02.143234Z 0 [System] [MY-010931] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-11-25T09:30:09.714524Z 267 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2026-11-25T09:30:09.715004Z 0 [System] [MY-013105] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2026-11-25T09:30:11.091651Z 0 [System] [MY-010910] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2026-11-25T09:30:11.092816Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-11-25T09:30:11.567557Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-11-25T09:30:11.693777Z 0 [System] [MY-010116] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 11828
+2026-11-25T09:30:11.962749Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-25T09:30:23.173673Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-25T09:30:28.007681Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-11-25T09:30:28.011253Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-11-25T09:30:28.326691Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-11-25T09:30:28.326819Z 0 [System] [MY-010931] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2026-11-25T09:30:33.346833Z 8 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2026-11-25T09:30:33.347264Z 0 [System] [MY-013105] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2026-11-25T09:30:34.287576Z 0 [System] [MY-010910] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2026-11-25T09:30:34.290122Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-11-27T09:48:12.660972Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-11-27T09:48:12.731381Z 0 [System] [MY-010116] [Server] C:\oracle_install\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 15000
+2026-11-27T09:48:14.480406Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
