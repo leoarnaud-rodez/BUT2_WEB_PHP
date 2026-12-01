@@ -1,6 +1,35 @@
 <?php
 	$tentativeConnection = false;
 	session_start()
+	
+	$donneesEnvoyees=true;
+	$login="";
+	
+	if (isset($_COOKIE['login'])) {
+		$login=$_COOKIE['login'];
+	}
+	
+	$password="";
+	
+	if (isset($_GET['login']) && $_GET['login']!="") {
+		$login=htmlspecialchars($_GET['login']);
+	} else {
+		$donneesEnvoyees=false;
+		$tentativeConnection=false;
+	}
+	
+	if (isset($_GET['password']) && $_GET['password']!="") {
+		$login=htmlspecialchars($_GET['password']);
+	} else {
+		$donneesEnvoyees=false;
+		$tentativeConnection=false;
+	}
+	
+	if ($donneesEnvoyees) { // tester dans la BD
+		$_SESSION['login']=$login;
+		// $_SESSION['password']=$password;
+		$_SESSION['maSession']=session_id();
+	}
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -52,36 +81,6 @@
 					}
 					?>
 					<!--- Contenu -->
-					<?php
-						$donneesEnvoyees=true;
-						$login="";
-						
-						if (isset($_COOKIE['login'])) {
-							$login=$_COOKIE['login'];
-						}
-						
-						$password="";
-						
-						if (isset($_GET['login']) && $_GET['login']!="") {
-							$login=htmlspecialchars($_GET['login']);
-						} else {
-							$donneesEnvoyees=false;
-							$tentativeConnection=false;
-						}
-						
-						if (isset($_GET['password']) && $_GET['password']!="") {
-							$login=htmlspecialchars($_GET['password']);
-						} else {
-							$donneesEnvoyees=false;
-							$tentativeConnection=false;
-						}
-						
-						if ($donneesEnvoyees) {
-							$_SESSION['login']=$login;
-							$_SESSION['password']=$password;
-							$_SESSION['maSession']=session_id();
-						}
-					?>
 					<div class="col-md-6 col-12">
 						Identifiant : <input type="text" name="login" placeholder="Tapez votre numéro de compte" class="form-control">
 					</div>

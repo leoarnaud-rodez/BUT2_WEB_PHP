@@ -24,7 +24,7 @@
 		if (isset($_POST['adresse2']) && $_POST['adresse2'] == "" && strlen($_POST['adresse2']) <= 35) {	
 			$classAdresseDeux = "enRouge";
 		} else { $classAdresseDeux = ""; }
-		if (isset($_POST['cdp']) && $_POST['cdp'] == "" && !preg_match("/^(?:0[1-9]|[1-8]\d|9[0-8]\d{3})$/",$_POST['cdp'])) {	
+		if (isset($_POST['cdp']) && $_POST['cdp'] == "" && !preg_match("/^(?:0[1-9]|[1-8]\d|9[0-8])\d{3}$/",$_POST['cdp'])) {	
 			$classCodePostal = "enRouge";
 		} else { $classCodePostal = ""; }
 		if (isset($_POST['ville']) && $_POST['ville'] == "" && strlen($_POST['ville']) <= 35) {	
